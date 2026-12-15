@@ -107,5 +107,6 @@
       "max": 10,
       "default": 5
     }
-  ]
+  ],
+  "catalogue": {"category": "game", "kolibri": {"categories": ["social_sciences"], "activities": ["explore"]}, "themes": ["our-world"], "players": "solo", "try_next": ["singe"], "subtitle": {"en": "Street photo guessing game", "fr": "Devinez le lieu d’une photo de rue"}}
 }

@@ -20,3 +20,4 @@ channel.
   region's countries and away from borders, with the photos' credits and license, and each
   photo's region, continent and neighbouring countries for scoring.
 - The world map comes from SINGE (Natural Earth borders).
+- ACCESSIBILITY.md says what BeaconHunt does so that everyone can play it, and its known gaps. For the website: a `catalogue` section in `game/edugame-hub.json` (a game) with its subtitle.
