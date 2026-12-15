@@ -1,9 +1,9 @@
 """
-Making a photo pack for one region (see docs/PACK_TOOL.md and, in kolibri-games,
+Making a photo pack for one region (see docs/PACK_TOOL.md and, in edugame-hub,
 docs/PHOTO_PACKS.md for the format).
 
 The steps, each of which can be stopped and run again (finished work is kept
-in <out>/.build/<region>/, a hidden folder that Kolibri Games ignores):
+in <out>/.build/<region>/, a hidden folder that Edugame Hub ignores):
 
 1. Coverage: fetch Mapillary's coverage tiles over the region's countries. At
    zoom 8 a tile is about 150 km across; its "sequence" layer lists every
@@ -518,7 +518,7 @@ def build(region_id, out_dir, client, opts=None, log=print, today=None):
         "places": len(places),
         "license": LICENSE,
         "source": "Mapillary",
-        "made_with": "BeaconHunt pack tool (github.com/togetherings/beacon-hunt)",
+        "made_with": "BeaconHunt pack tool (github.com/togetherings-org/beacon-hunt)",
     }
     legal = opts.legal_text if opts.legal_text is not None else get_legal_text(client, build_dir, log)
     _save_json(os.path.join(pack_dir, "pack.json"), info, indent=2)
