@@ -1,6 +1,6 @@
 # BeaconHunt
 
-A geography game for [Edugame Hub](https://github.com/togetherings/edugame-hub): look at a
+A geography game for [Edugame Hub](https://github.com/togetherings-org/edugame-hub): look at a
 street photo (often a 360° one you can look around in) and find the country it was taken in.
 Built for offline learning on Internet-in-a-Box and other Kolibri servers, or Edugame Hub on its own.
 
@@ -32,7 +32,7 @@ Built for offline learning on Internet-in-a-Box and other Kolibri servers, or Ed
 Needs Edugame Hub 0.2.0 or later.
 
 1. Download `beacon-hunt-<version>.zip` from this repository's
-   [Releases](https://github.com/togetherings/beacon-hunt/releases).
+   [Releases](https://github.com/togetherings-org/beacon-hunt/releases).
 2. In Kolibri, open **Games**, then **Setup** (device administrators), and install the zip.
 3. Copy one or more photo packs into the photo-packs folder (see
    [docs/PACK_TOOL.md](docs/PACK_TOOL.md)). The Setup page lists the packs it finds.
@@ -52,7 +52,7 @@ beacon-pack build west-africa --out packs --zip
 With Edugame Hub' preview server (no Kolibri needed):
 
 ```bash
-pip install "edugame-hub @ git+https://github.com/togetherings/edugame-hub" pillow
+pip install "edugame-hub @ git+https://github.com/togetherings-org/edugame-hub" pillow
 python -m tests.make_demo_pack demo-packs          # 10 drawn "photos", no internet needed
 mkdir -p demo-games && ln -s "$PWD/game" demo-games/beacon-hunt
 edugame-hub-preview demo-games --photos demo-packs
@@ -63,7 +63,7 @@ Then open http://127.0.0.1:8765/.
 ## Tests
 
 ```bash
-pip install -e ".[test]" "edugame-hub @ git+https://github.com/togetherings/edugame-hub"
+pip install -e ".[test]" "edugame-hub @ git+https://github.com/togetherings-org/edugame-hub"
 python -m pytest                 # the pack tool (against a pretend Mapillary) and the game files
 python -m tests.e2e_browser      # plays the game in a browser (Playwright with Chromium)
 ```

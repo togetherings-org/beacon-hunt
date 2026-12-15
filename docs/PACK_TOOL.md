@@ -13,7 +13,7 @@ You need Python 3.8 or later and a Mapillary client token: on mapillary.com, go 
 **Developers**, register an app, and copy its **client token** (it starts with `MLY|`).
 
 ```bash
-git clone https://github.com/togetherings/beacon-hunt
+git clone https://github.com/togetherings-org/beacon-hunt
 cd beacon-hunt
 python3 -m venv .venv
 . .venv/bin/activate

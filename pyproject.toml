@@ -19,8 +19,8 @@ dependencies = []
 test = ["pytest", "pillow", "playwright"]
 
 [project.urls]
-Homepage = "https://github.com/togetherings/beacon-hunt"
-Issues = "https://github.com/togetherings/beacon-hunt/issues"
+Homepage = "https://github.com/togetherings-org/beacon-hunt"
+Issues = "https://github.com/togetherings-org/beacon-hunt/issues"
 
 [project.scripts]
 beacon-pack = "beacon_pack.cli:main"

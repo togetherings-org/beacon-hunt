@@ -518,7 +518,7 @@ def build(region_id, out_dir, client, opts=None, log=print, today=None):
         "places": len(places),
         "license": LICENSE,
         "source": "Mapillary",
-        "made_with": "BeaconHunt pack tool (github.com/togetherings/beacon-hunt)",
+        "made_with": "BeaconHunt pack tool (github.com/togetherings-org/beacon-hunt)",
     }
     legal = opts.legal_text if opts.legal_text is not None else get_legal_text(client, build_dir, log)
     _save_json(os.path.join(pack_dir, "pack.json"), info, indent=2)

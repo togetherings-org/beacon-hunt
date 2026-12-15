@@ -1,6 +1,6 @@
 # Notes for working on this repository
 
-- `game/` is the BeaconHunt game for Edugame Hub (github.com/togetherings/edugame-hub). It uses
+- `game/` is the BeaconHunt game for Edugame Hub (github.com/togetherings-org/edugame-hub). It uses
   the hub's `photo-guess` service; the server keeps the answers, the page only shows photos.
 - `beacon_pack/` is the pack tool (standard library only). Never commit a Mapillary token or a
   photo pack: the token comes from `MAPILLARY_TOKEN`, and photos are CC BY-SA, not MIT.

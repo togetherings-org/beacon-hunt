@@ -11,7 +11,7 @@ permissions:
 
 env:
   # The Edugame Hub version the game is tested with (needs the photo-guess service, 0.2.0+).
-  EDUGAME_HUB: "edugame-hub @ git+https://github.com/togetherings/edugame-hub@main"
+  EDUGAME_HUB: "edugame-hub @ git+https://github.com/togetherings-org/edugame-hub@main"
 
 jobs:
   unit:
