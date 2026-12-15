@@ -27,6 +27,11 @@ Built for offline learning on Internet-in-a-Box and other Kolibri servers, or Ed
 | `tests/` | tests, a pretend Mapillary and a demo pack |
 | `docs/PACK_TOOL.md` | how to make photo packs |
 
+## Accessibility
+
+[ACCESSIBILITY.md](ACCESSIBILITY.md) says what BeaconHunt does so that everyone can play it, and what it doesn't do
+yet.
+
 ## Install the game
 
 Needs Edugame Hub 0.2.0 or later.
