@@ -6,6 +6,7 @@ First version. Needs Edugame Hub 0.3.0 or later (in Kolibri, or on its own). It'
 (`"type": "server"`): the hub's server keeps the answers, so it's installed on the games page, not put in a
 channel.
 
+- **The icon:** its dark square has a lighter edge, so it shows on dark pages, and the picture stays inside the rounded corners (Edugame Kit's docs/ICONS.md).
 - The game: a street photo (360° photos can be looked around) and a world map. Two modes: find
   the country (1,000 points, or 500 for a country next door, 300 for the same region, 100 for the
   same continent) or put a pin on the place (up to 1,000 points, fewer the further away).
