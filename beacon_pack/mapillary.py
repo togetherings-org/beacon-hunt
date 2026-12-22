@@ -32,7 +32,7 @@ IMAGE_FIELDS = ("id,geometry,computed_geometry,is_pano,camera_type,captured_at,c
 TOKEN_ENV = "MAPILLARY_TOKEN"
 TRIES = 4
 #: Some sites (like creativecommons.org) refuse Python's default user agent.
-USER_AGENT = "beacon-pack (BeaconHunt pack tool; https://github.com/togetherings-org/beacon-hunt)"
+USER_AGENT = "beacon-pack (Beacon Hunt pack tool; https://github.com/togetherings-org/beacon-hunt)"
 
 
 class MapillaryError(Exception):

@@ -1,5 +1,5 @@
 """
-Browser test: plays BeaconHunt through Edugame Hub' preview server (the real
+Browser test: plays Beacon Hunt through Edugame Hub' preview server (the real
 games page, SDK, sandbox and photo-guess service), with the demo photo pack.
 Needs edugame-hub (0.2.0 or later), Playwright with Chromium, and Pillow.
 
@@ -83,7 +83,7 @@ def main():
 
             # The game is on the lobby, and playable (the photo pack was found).
             page.goto(base + "?as=amina")
-            page.locator(".game", has_text="BeaconHunt").wait_for()
+            page.locator(".game", has_text="Beacon Hunt").wait_for()
 
             # The coach sets it to 3 photos on the Africa map, finding the country.
             page.goto(base + "?as=coach#/settings/" + GAME)
@@ -196,7 +196,7 @@ def main():
     errors = [e for e in errors if "favicon" not in e]
     if errors:
         raise SystemExit("Browser errors:\n" + "\n".join(errors))
-    print("BeaconHunt browser test passed.")
+    print("Beacon Hunt browser test passed.")
 
 
 if __name__ == "__main__":

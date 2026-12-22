@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "beacon-hunt"
 dynamic = ["version"]
-description = "BeaconHunt's pack tool: makes photo packs from Mapillary for the BeaconHunt game in Edugame Hub."
+description = "Beacon Hunt's pack tool: makes photo packs from Mapillary for the Beacon Hunt game in Edugame Hub."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }

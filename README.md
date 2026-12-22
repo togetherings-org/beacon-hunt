@@ -1,4 +1,4 @@
-# BeaconHunt
+# Beacon Hunt
 
 A geography game for [Edugame Hub](https://github.com/togetherings-org/edugame-hub): look at a
 street photo (often a 360° one you can look around in) and find the country it was taken in.
@@ -21,15 +21,15 @@ Built for offline learning on Internet-in-a-Box and other Kolibri servers, or Ed
 | Folder | What it is |
 |---|---|
 | `game/` | the game: `edugame-hub.json`, the page, the map and the photo viewer |
-| `game/map/` | the world map, from the SINGE geography game's map (Natural Earth borders, public domain) |
+| `game/map/` | the world map, from the Singe Maps geography game's map (Natural Earth borders, public domain) |
 | `beacon_pack/` | the pack tool, `beacon-pack` (Python, standard library only) |
-| `tools/import_singe_map.py` | makes `game/map/` from SINGE's map |
+| `tools/import_singe_map.py` | makes `game/map/` from Singe Maps' map |
 | `tests/` | tests, a pretend Mapillary and a demo pack |
 | `docs/PACK_TOOL.md` | how to make photo packs |
 
 ## Accessibility
 
-[ACCESSIBILITY.md](ACCESSIBILITY.md) says what BeaconHunt does so that everyone can play it, and what it doesn't do
+[ACCESSIBILITY.md](ACCESSIBILITY.md) says what Beacon Hunt does so that everyone can play it, and what it doesn't do
 yet.
 
 ## Install the game
@@ -98,5 +98,5 @@ EdugameHub.finish({})                       -> the server adds up the score
 
 ## License
 
-The code is MIT (see LICENSE). The map is from Natural Earth (public domain) by way of SINGE.
+The code is MIT (see LICENSE). The map is from Natural Earth (public domain) by way of Singe Maps.
 Photo packs are CC BY-SA 4.0 (Mapillary contributors) and are not part of this repository.

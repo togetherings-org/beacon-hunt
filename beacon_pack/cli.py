@@ -1,5 +1,5 @@
 """
-beacon-pack: make BeaconHunt photo packs from Mapillary.
+beacon-pack: make Beacon Hunt photo packs from Mapillary.
 
     beacon-pack regions
     beacon-pack build west-africa --out packs --places 1000 --zip
@@ -47,7 +47,7 @@ def cmd_check(args):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(prog="beacon-pack", description="Make BeaconHunt photo packs from Mapillary.")
+    parser = argparse.ArgumentParser(prog="beacon-pack", description="Make Beacon Hunt photo packs from Mapillary.")
     sub = parser.add_subparsers(dest="command")
     sub.required = True
 

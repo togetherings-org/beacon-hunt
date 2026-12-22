@@ -408,7 +408,7 @@ def license_text(region_title, legal):
         "licensed under the Creative Commons Attribution-ShareAlike 4.0 International\n"
         "license (CC BY-SA 4.0): %s\n\n"
         "Each photo's author, date and Mapillary address are in CREDITS.txt and places.json,\n"
-        "and BeaconHunt shows them with the photo. The photos are Mapillary's 2048-pixel\n"
+        "and Beacon Hunt shows them with the photo. The photos are Mapillary's 2048-pixel\n"
         "versions, unchanged except that hidden data in the files (such as GPS) was removed.\n\n"
         "You may share and adapt these photos, also for commercial use, if you give\n"
         "credit, say if you changed them, and share your changes under the same license.\n"
@@ -518,7 +518,7 @@ def build(region_id, out_dir, client, opts=None, log=print, today=None):
         "places": len(places),
         "license": LICENSE,
         "source": "Mapillary",
-        "made_with": "BeaconHunt pack tool (github.com/togetherings-org/beacon-hunt)",
+        "made_with": "Beacon Hunt pack tool (github.com/togetherings-org/beacon-hunt)",
     }
     legal = opts.legal_text if opts.legal_text is not None else get_legal_text(client, build_dir, log)
     _save_json(os.path.join(pack_dir, "pack.json"), info, indent=2)

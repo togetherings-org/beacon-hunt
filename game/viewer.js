@@ -1,4 +1,4 @@
-/* BeaconHunt's photo viewer.
+/* Beacon Hunt's photo viewer.
  *
  * 360° photos (equirectangular: twice as wide as tall, the whole sphere) are
  * shown with a small WebGL viewer: drag to look around, wheel or pinch to

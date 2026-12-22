@@ -2,6 +2,9 @@
 
 ## 0.1.0
 
+The game is **Beacon Hunt**, two words like the other games (it was written BeaconHunt before this first release;
+togetherings-org/plans#19). Ids, the repository, the pack tool's name (`beacon-pack`) and photo packs don't change.
+
 First version. Needs Edugame Hub 0.3.0 or later (in Kolibri, or on its own). It's a Server Game
 (`"type": "server"`): the hub's server keeps the answers, so it's installed on the games page, not put in a
 channel.
@@ -20,5 +23,5 @@ channel.
 - The pack tool, `beacon-pack`: makes a region's photo pack from Mapillary, spread over the
   region's countries and away from borders, with the photos' credits and license, and each
   photo's region, continent and neighbouring countries for scoring.
-- The world map comes from SINGE (Natural Earth borders).
-- ACCESSIBILITY.md says what BeaconHunt does so that everyone can play it, and its known gaps. For the website: a `catalogue` section in `game/edugame-hub.json` (a game) with its subtitle.
+- The world map comes from Singe Maps (Natural Earth borders).
+- ACCESSIBILITY.md says what Beacon Hunt does so that everyone can play it, and its known gaps. For the website: a `catalogue` section in `game/edugame-hub.json` (a game) with its subtitle.

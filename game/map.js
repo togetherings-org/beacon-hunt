@@ -1,8 +1,8 @@
-/* BeaconHunt's world map: draw the countries, zoom and pan, click to pick one.
+/* Beacon Hunt's world map: draw the countries, zoom and pan, click to pick one.
  *
- * The shapes come from map/world.js (SINGE's world map, made by
+ * The shapes come from map/world.js (Singe Maps' world map, made by
  * tools/import_singe_map.py). They're SVG paths in a Miller projection, so the
- * map is one <svg> and zooming just changes its viewBox (the same way SINGE
+ * map is one <svg> and zooming just changes its viewBox (the same way Singe Maps
  * does it). Small islands also appear, enlarged, in boxes under the main map
  * (the "strip"), shown only when a game can include them.
  *
