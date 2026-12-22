@@ -1,5 +1,5 @@
 """
-Make BeaconHunt's map files from SINGE's world map (maps/world.js in the SINGE
+Make Beacon Hunt's map files from Singe Maps' world map (maps/world.js in the Singe Maps
 game, built from Natural Earth's public-domain country borders).
 
     python tools/import_singe_map.py path/to/singe/maps/world.js
@@ -7,7 +7,7 @@ game, built from Natural Earth's public-domain country borders).
 Writes:
 
 * game/map/world.js        the shapes the game draws: every country's outline
-                           (SVG path in SINGE's Miller projection), its code,
+                           (SVG path in Singe Maps' Miller projection), its code,
                            UN sub-region, a marker point and the inset boxes for
                            small islands. A script (window.BEACON_MAP = {...}),
                            so the game can load it with a plain <script> tag.
@@ -24,7 +24,7 @@ tools/population.json, from Natural Earth. To refresh it:
 
     python tools/import_singe_map.py --population path/to/ne_10m_admin_0_countries.geojson
 
-Run it again if SINGE's map changes. Nothing else needs editing by hand.
+Run it again if Singe Maps' map changes. Nothing else needs editing by hand.
 """
 import json
 import math
@@ -39,13 +39,13 @@ from beacon_pack import geo, regions as R  # noqa: E402  (the continents and the
 NEIGHBOUR_KM = 160.0
 
 #: world.js is this line followed by the map's JSON and ";" (beacon_pack/geo.py reads it back).
-MAP_PREFIX = "/* Made by tools/import_singe_map.py from SINGE's world map. Don't edit by hand. */\nwindow.BEACON_MAP = "
+MAP_PREFIX = "/* Made by tools/import_singe_map.py from Singe Maps' world map. Don't edit by hand. */\nwindow.BEACON_MAP = "
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "game", "map")
 
 
 def miller_inverse(y_deg):
-    """Latitude for a Miller 'degree-equivalent' y (the inverse of SINGE's miller())."""
+    """Latitude for a Miller 'degree-equivalent' y (the inverse of Singe Maps' miller())."""
     return math.degrees((math.atan(math.exp(0.8 * math.radians(y_deg))) - math.pi / 4) / 0.4)
 
 
@@ -74,7 +74,7 @@ def save_population(geojson_path):
     """Make tools/population.json from Natural Earth's 10m countries file (POP_EST, public domain).
 
     Download ne_10m_admin_0_countries.geojson from github.com/nvkelso/natural-earth-vector
-    (folder geojson). Its ADM0_A3 codes are the same as SINGE's.
+    (folder geojson). Its ADM0_A3 codes are the same as Singe Maps'.
     """
     with open(geojson_path, encoding="utf-8") as f:
         features = json.load(f)["features"]
@@ -161,7 +161,7 @@ def convert(src):
         c["weight"] = max(1, int(round((max(area, 1.0) * max(c["population"], 1)) ** 0.25)))
 
     world = {
-        "source": "SINGE world map (tools/import_singe_map.py), from Natural Earth 10m Admin 0 - Countries (public domain).",
+        "source": "Singe Maps world map (tools/import_singe_map.py), from Natural Earth 10m Admin 0 - Countries (public domain).",
         "projection": m["projection"], "size": m["size"], "strip": m["strip"], "strip_y": m.get("strip_y"),
         "insets": m["insets"],
         "lakes": m.get("lakes", []), "regions": regions,

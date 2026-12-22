@@ -1,4 +1,4 @@
-/* BeaconHunt: look at a street photo and find where it was taken.
+/* Beacon Hunt: look at a street photo and find where it was taken.
  *
  * The Edugame Hub server ("photo-guess" service) does the real work: it
  * picks the photos from the device's photo packs, sends one round at a time,
@@ -268,7 +268,7 @@
   KG.ready().then(function (info) {
     S.info = info;
     if (info.preview) {
-      $("intro-rule").textContent = "BeaconHunt needs Edugame Hub to play, because the server keeps the answers.";
+      $("intro-rule").textContent = "Beacon Hunt needs Edugame Hub to play, because the server keeps the answers.";
       $("btn-start").disabled = true;
       return;
     }

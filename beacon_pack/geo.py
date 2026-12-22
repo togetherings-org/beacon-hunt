@@ -5,7 +5,7 @@ Using the game's own map keeps the pack and the game in step: a photo is only
 put in a country if, on the map the learner clicks, the photo's spot is inside
 that country and not close to a border.
 
-The map is in SINGE's Miller projection (see tools/import_singe_map.py):
+The map is in Singe Maps' Miller projection (see tools/import_singe_map.py):
 
     x = (lon + 180) * k
     y = (miller(lat_top) - miller(lat)) * k

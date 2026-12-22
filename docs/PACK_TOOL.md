@@ -1,6 +1,6 @@
 # Making photo packs
 
-BeaconHunt's photos come in **photo packs**, one per region of the world (West Africa, South
+Beacon Hunt's photos come in **photo packs**, one per region of the world (West Africa, South
 America, and so on). The pack tool, `beacon-pack`, makes a pack from
 [Mapillary](https://www.mapillary.com)'s street photos. Run it on a computer with internet (Linux,
 macOS, or Windows with WSL), then copy the pack to the device.
@@ -132,13 +132,13 @@ sudo cp /media/usb/west-africa.zip /library/kolibri/edugame_hub/photo-packs/
 ```
 
 Then open Edugame Hub' **Setup** page: the photo packs panel lists the pack and anything wrong
-with it. BeaconHunt plays every pack's photos, on the whole world map or on a continent's map.
+with it. Beacon Hunt plays every pack's photos, on the whole world map or on a continent's map.
 
 ## The license
 
 Mapillary's photos are under **CC BY-SA 4.0**. That means:
 
-* credit the author: BeaconHunt shows the author, date, "Mapillary", the license and the photo's
+* credit the author: Beacon Hunt shows the author, date, "Mapillary", the license and the photo's
   Mapillary address with every answer. On a device without internet the address is plain text,
   not a link, which the license allows (it asks for credit "reasonable to the medium").
 * include the license: each pack has `LICENSE.txt` with the full text, and `CREDITS.txt`.

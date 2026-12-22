@@ -1,13 +1,13 @@
 # Accessibility
 
-What BeaconHunt does so that everyone can play it, and what it doesn't do yet. If something stops you from playing,
+What Beacon Hunt does so that everyone can play it, and what it doesn't do yet. If something stops you from playing,
 please [open an issue](https://github.com/togetherings-org/edugame-hub/issues/new/choose) and say what you use (a keyboard, a screen
 reader, a phone ...): we'd like to fix it.
 
-BeaconHunt plays on an Edugame Hub games page. It isn't made with Edugame Kit, so the kit's Options and list
+Beacon Hunt plays on an Edugame Hub games page. It isn't made with Edugame Kit, so the kit's Options and list
 of keys don't apply.
 
-## What BeaconHunt does
+## What Beacon Hunt does
 
 - **Screen readers:** the result of each guess is read out (a status message).
 - **Text size:** text is sized in `rem` (almost everywhere).
