@@ -16,4 +16,11 @@
   person in GitHub's Releases page (tag `vX.Y.Z`); the Release workflow attaches the game zip.
 - Tests: `python -m pytest`; `python -m tests.e2e_browser` (needs edugame-hub, Playwright, Pillow).
 - Keep the game light: it runs on old phones and laptops, served by a Raspberry Pi.
+- **This project's `status` issue has only its version, what's next, and what's done**, in under 2,000 characters.
+  Anything still to do gets its own issue, and reference goes in `docs/` (togetherings-org/plans' README, "Current
+  progress").
+- **New issues** get the labels in togetherings-org/plans' README: `planned` or `idea`, `from-owner` or `from-claude`,
+  and a kind when one fits (`bug`, `accessibility`, `translation`, `documentation`, `help wanted`).
+- **Test pictures never go in the repository** (`screenshots/`, `kolibri-screenshots/`,
+  `games-page-screenshots/`).
 - Writing style for anything users see: plain words, sentence case, active voice.
