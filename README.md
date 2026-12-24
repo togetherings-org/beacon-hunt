@@ -1,7 +1,10 @@
-# Beacon Hunt
+# <img src="game/icon.svg" alt="" width="32" height="32"> Beacon Hunt
 
 A geography game for [Edugame Hub](https://github.com/togetherings-org/edugame-hub): look at a
 street photo (often a 360° one you can look around in) and find the country it was taken in.
+
+[Download Beacon Hunt](https://github.com/togetherings-org/beacon-hunt/releases) · [What's next](https://faya.games/plans/#beacon-hunt)
+
 Built for offline learning on Internet-in-a-Box and other Kolibri servers, or Edugame Hub on its own.
 
 * Two modes. **Country:** click the country; the right one scores 1,000, a country next door
@@ -100,3 +103,7 @@ EdugameHub.finish({})                       -> the server adds up the score
 
 The code is MIT (see LICENSE). The map is from Natural Earth (public domain) by way of Singe Maps.
 Photo packs are CC BY-SA 4.0 (Mapillary contributors) and are not part of this repository.
+
+---
+
+A resource in [Faya Games](https://faya.games/), a project by [Togetherings](https://github.com/togetherings-org).
